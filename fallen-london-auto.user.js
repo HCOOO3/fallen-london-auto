@@ -6,6 +6,8 @@
 // @match        https://www.fallenlondon.com/*
 // @run-at       document-idle
 // @grant        none
+// @updateURL    https://raw.githubusercontent.com/HCOOO3/fallen-london-auto/main/fallen-london-auto.user.js
+// @downloadURL  https://raw.githubusercontent.com/HCOOO3/fallen-london-auto/main/fallen-london-auto.user.js
 // ==/UserScript==
 
 (function () {

@@ -42,6 +42,9 @@
 1. 浏览器装 **Tampermonkey**（脚本管理器）
 2. 打开 `fallen-london-auto.user.js`（拖进浏览器，或用 Tampermonkey 的「实用工具 → 导入」）
 3. Tampermonkey 弹出安装页 → 点 **安装 / 更新**
+
+> GitHub 直链（点开即弹 Tampermonkey 安装页）：
+> `https://raw.githubusercontent.com/HCOOO3/fallen-london-auto/main/fallen-london-auto.user.js`
 4. 打开 `https://www.fallenlondon.com/`，右下角出现深色面板即成功
 
 ### 更新到新版本
