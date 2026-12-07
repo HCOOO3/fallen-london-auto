@@ -2,8 +2,7 @@
 
 > 版本 **v1.2.0** · Tampermonkey 用户脚本 · 脚本文件 `fallen-london-auto.user.js`
 > 适配站点：`https://www.fallenlondon.com/`（React 版本，非老 StoryNexus）
-
-> 仓库地址：https://github.com/HCOOO3/fallen-london-auto · 脚本文件 `fallen-london-auto.user.js`
+> 仓库地址：https://github.com/HCOOO3/fallen-london-auto
 
 ---
 
